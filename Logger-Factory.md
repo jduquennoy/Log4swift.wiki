@@ -8,6 +8,7 @@ Imagine you have configured your system with only two loggers :
 * A logger with a UTI of "project.feature1"
 
 First, you request a logger with a UTI of "project.feature1". Quite easy, the logger factory will do that :
+
 1. Look for an existing logger with UTI "project.feature1". A logger is found.
 2. Return the found logger.
 
