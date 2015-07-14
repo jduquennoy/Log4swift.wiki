@@ -1,4 +1,3 @@
-# The different log levels
 Log4swift defines 5 log levels :
 * Fatal
 * Error
