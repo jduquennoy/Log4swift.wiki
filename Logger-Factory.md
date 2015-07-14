@@ -13,15 +13,17 @@ First, you request a logger with a UTI of "project.feature1". Quite easy, the lo
 2. Return the found logger.
 
 You request a logger with a UTI of "project.feature1.logger". Here is what the logger factory will do to satisfy this request :
+
 1. Look for an existing logger with UTI "project.feature1.logger". None is found.
 2. Look for an existing logger with UTI "project.feature1". A logger is found
 3. Create a generated logger with the found logger as parent (see [[the logger description page|Logger]] for more details on generated loggers).
-4. Register the generated logger with the originally requested UTI.
-3. Return the generated logger.
-Next time this UTI will be requested, the logger will be found in the existing loggers list.
+4. Register the generated logger with the originally requested UTI so that next time this UTI will be requested, the logger will be found in the existing loggers list.
+5. Return the generated logger.
 
 You now request a logger with a UTI of "project2.anotherLogger". Here is what the logger factory will do :
+
 1. Look for an existing logger with UTI "project2.anotherLogger". None is found.
 2. Look for an existing logger with UTI "project2". None is found.
-3. Return a generated logger with the root logger as parent (see [[the logger description page|Logger]] for more details on generated loggers).
-Next time this UTI will be requested, the logger will be found in the existing loggers list.
+3. Create a generated logger with the root logger as parent (see [[the logger description page|Logger]] for more details on generated loggers).
+4. Register the generated logger with the originally requested UTI so that next time this UTI will be requested, the logger will be found in the existing loggers list.
+5. Return the generated logger.
