@@ -27,3 +27,5 @@ You now request a logger with a UTI of "project2.anotherLogger". Here is what th
 3. Create a generated logger with the root logger as parent (see [[the logger description page|Logger]] for more details on generated loggers).
 4. Register the generated logger with the originally requested UTI so that next time this UTI will be requested, the logger will be found in the existing loggers list.
 5. Return the generated logger.
+
+**Note :** All generated loggers will be removed from the list of existing loggers when a new logger is registered.
