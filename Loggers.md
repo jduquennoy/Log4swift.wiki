@@ -7,12 +7,6 @@ See the dedicated pages for detailed explanation of how each object works :
 * [[The logger|Logger]]
 * [[The logger factory|LoggerFactory]]
 
-## The logger
-The logger is the object you will use to log messages.
-It is associated with three parameters :
-* a UTI-style identifier (for exemple _project.feature1.loggerName_)
-* a Threshod level, below which 
-
 ## The logger factory
 This object holds the configuration of the logging system.
 As such, it is the main entry point when using log4swift, and most projects will only use one instance of it.
