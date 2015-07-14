@@ -2,7 +2,7 @@
 A logger is an object you will use to log messages.
 It is associated with three parameters :
 * a UTI-style identifier (for exemple _project.feature1.loggerName_)
-* a [[Threshold level|LogLevel]], below which messages will be ignored
+* a [[Threshold level|Log Levels]], below which messages will be ignored
 * a list of [[appenders|Appenders]], to which messages will be sent
 
 ## Real logger vs generated loggers
