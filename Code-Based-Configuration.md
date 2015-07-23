@@ -26,6 +26,7 @@ let rootLogger = LoggerFactory.sharedInstance().rootLogger;
 You have two ways to create and configure a new logger :
 
 * using the factory to get a pre-configured and pre-registered logger
+
 ````
 let newLogger = LoggerFactory.sharedInstance.getLogger("newLoggerIdentifier");
 // insert here your custom configurations
@@ -33,6 +34,7 @@ let newLogger = LoggerFactory.sharedInstance.getLogger("newLoggerIdentifier");
 The created logger's configuration will be based on the closest available logger (see documentation on [[The logger factory|Logger Factory]] for more details), you will just have to customize it.
 
 * create a new one manually, and register it to the factory
+
 ````
 let newLogger = Logger("newLoggerIdentifier);
 // insert here your custom configurations
@@ -75,8 +77,22 @@ appender.formatter = consoleFormatter;
 ````
 
 ## Complete exemple
-In this exemple, we setup the logging system to issue all logs but debug ones to the console, and error logs to a specific file. A formatter is used to add the current date to the log entry, and a custom logger is defined to also print its debug messages to the console.
+In this exemple, we setup the logging system to issue all logs but debug ones to the console, and error logs to a specific file. A formatter is used to add the current date to the log entry, and a custom logger called "application.feature" is defined to also print its debug messages to the console.
 
 ````
-TODO
+let sharedFactory = LoggerFactory.sharedInstance;
+
+let defaultFormatter = try! PatternFormatter(identifier: "default formatter", pattern: "%d - %m");
+
+let consoleAppender = ConsoleAppender("consoleAppender");
+consoleAppender.formatter = defaultFormatter;
+let fileAppender = FileAppender(identifier: "fileAppender", filePath: "/var/log/errors.log");
+fileAppender.formatter = defaultFormatter;
+fileAppender.thresholdLevel = .Error;
+
+sharedFactory.rootLogger.appenders = [consoleAppender, fileAppender];
+sharedFactory.rootLogger.thresholdLevel = .Info;
+
+let debugLogger = sharedFactory.getLogger("application.feature");
+debugLogger.thresholdLevel = .Debug;
 ````
