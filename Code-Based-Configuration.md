@@ -44,9 +44,9 @@ LoggerFactory.sharedInstance.registerLogger(newLogger);
 The created logger will use a default empty configuration.
 
 ### Properties to configure on a logger
-* identifier : requested by the init, it cannot be changed afterwards. See 
-* appenders : defines where the logs will be sent
-* thresholdLevel : defines the [[log level|Log Levels]] below which logs will be ignored.
+* **identifier**: requested by the init, it cannot be changed afterwards. See 
+* **appenders**: defines where the logs will be sent
+* **thresholdLevel**: defines the [[log level|Log Levels]] below which logs will be ignored.
 
 ## Configuration of appenders
 The only way to create appenders is the manual way : call its constructor. Once created, the appender can be added to a logger to be used.
@@ -61,9 +61,9 @@ logger.appenders = [newAppender];
 All appenders have some base properties, and each kind of appender has its own ones. See [[the list of provided appenders|Provided Appenders]] for a complete list.
 
 ### Properties common to all appenders
-* identifier : this identifier is used for the dictionary-based configuration, it is useless in the case of a code based configuration.
-* thresholdLevel : defines the [[log level|Log Levels]] below which logs will be ignored.
-* formatter : the optional formatter that will be used to process the messages before sending them to their final destination. If formatter is nil, the the message will be written to its destination without formatting.
+* **identifier**: this identifier is used for the dictionary-based configuration, it is useless in the case of a code based configuration.
+* **thresholdLevel**: defines the [[log level|Log Levels]] below which logs will be ignored.
+* **formatter**: the optional formatter that will be used to process the messages before sending them to their final destination. If formatter is nil, the the message will be written to its destination without formatting.
 
 ## Configuration of formatters
 The only way to create formatters is the manual way : call its constructor. Once created, the formatter can be added to an appender to be used.
