@@ -87,6 +87,7 @@ let defaultFormatter = try! PatternFormatter(identifier: "default formatter", pa
 
 let consoleAppender = ConsoleAppender("consoleAppender");
 consoleAppender.formatter = defaultFormatter;
+
 let fileAppender = FileAppender(identifier: "fileAppender", filePath: "/var/log/errors.log");
 fileAppender.formatter = defaultFormatter;
 fileAppender.thresholdLevel = .Error;
