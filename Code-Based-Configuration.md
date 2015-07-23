@@ -1,4 +1,4 @@
-# Configuring the logging system in your code
+# Configuring the logging system using the API
 
 ## Pros and cons
 ### Pros
@@ -7,6 +7,7 @@
 
 ### Cons
 * Quite verbose, not super easy to get an overview of the configuration
+* Requires to build a UI to modify the configuration at run time
 * Not fully accessible in Objective-C
 
 ## Configuration of loggers
