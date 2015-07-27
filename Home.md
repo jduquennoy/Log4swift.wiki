@@ -26,3 +26,5 @@ See the dedicated pages for detailed explanation of how each object works :
 
 * [[The logger|Logger]]
 * [[The logger factory|Logger Factory]]
+* [[The appenders|Provided Appenders]]
+* [[The formatters|Provided Formatters]]
