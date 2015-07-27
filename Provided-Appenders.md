@@ -15,7 +15,7 @@ This appender will write message to stdout or stderr.
 |---|---|---|---|---|
 | ThresholdLevel | ThresholdLevel | The [[log level|Log Levels]] bellow which messages will be ignored. | Debug |
 | Formatter | FormatterId | The formatter that will apply a format to the log message before sending it to its destination | No formatter |
-| ErrorThresholdLevel | The [[log level|Log Levels]] bellow which messages will be sent to stdOut. Messages at this level or above will be sent to stderr. | Error |
+| ErrorThresholdLevel | ErrorThresholdLevel | The [[log level|Log Levels]] bellow which messages will be sent to stdOut. Messages at this level or above will be sent to stderr. | Error |
 
 
 ### Aditionnal notes
