@@ -1,7 +1,7 @@
 # Formatters
 Formatters are in charge of transforming the message to make it fit a pre-defined format.
 
-There is currently only one appender available : the pattern formatter.
+There is currently only one formatter available : the pattern formatter.
 
 ## The pattern formatter
 
