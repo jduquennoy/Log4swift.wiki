@@ -10,13 +10,13 @@ All appenders have the following properties in common :
 | thresholdLevel | ThresholdLevel | The [[log level|Log Levels]] bellow which messages will be ignored. | Debug |
 | formatter | FormatterId | The formatter that will apply a format to the log message before sending it to its destination | No formatter |
 
-## The console appender
+## The StdOut appender
 
 This appender will write messages to stdout or stderr.
 
 ### Configuration parameters
 
-**Class** (to use in configuration dictionary) : ConsoleAppender
+**Class** (to use in configuration dictionary) : StdoutAppender
 
 | Propery name | Configuration parameter name | description | Default value |
 |---|---|---|---|---|
@@ -58,3 +58,14 @@ This appender will send the log messages over the network, to an NSLogger viewer
 | remotePort (init time only) | RemotePort | The TCP port to which log messages will be sent. | 50000 |
 | useLocalCache (init time only) | UseLocalCache | If set to YES, the log messages will be stored in memory if the viewer cannot be reached, to be sent once connected. | true |
 | useSSL (init time only) | UseSSL | If set to YES, the connection to the viewer will be secured using SSL. | true |
+
+## The ASL appender
+
+ASL stands for Apple System Log. This logger will send the messages to that service. By default the logs will be visible in the Console.app application, and stored in /var/log/system.log
+This appender is a good choice for release versions of most softwares.
+
+### Configuration parameters
+
+**Class** (to use in configuration dictionary) : ASLAppender
+
+The ASL appender has no additional properties.
