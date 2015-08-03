@@ -75,7 +75,10 @@ This appender is a good choice for release versions of most softwares.
 
 The ASL appender has no additional properties.
 
-### Example uses
+### Additional notes
+* ASL will filter out info and debug messages by default. This configuration can be changed either using aslmanager or editing /etc/asl.conf.
+
+### Exemple uses
 
 The ASL appender is a good candidate for released software.
 
