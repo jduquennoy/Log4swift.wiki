@@ -18,10 +18,12 @@ This appender will write messages to stdout or stderr.
 
 **Class** (to use in configuration dictionary) : StdoutAppender
 
-| Propery name | Configuration parameter name | description | Default value |
+| Propery name | Configuration dictionary parameter | description | Default value |
 |---|---|---|---|---|
 | errorThresholdLevel | ErrorThresholdLevel | The [[log level|Log Levels]] bellow which messages will be sent to stdOut. Messages at this level or above will be sent to stderr. | Error |
 
+### Example uses
+The StdoutAppender is a good candidate for CLI tools, or to issue logs to Xcode's console while developing.
 
 ### Additionnal notes
 
@@ -36,7 +38,7 @@ This appender will write messages to a file.
 
 **Class** (to use in configuration dictionary) : FileAppender
 
-| Propery name | Configuration parameter name | description | Default value |
+| Propery name | Configuration dictionary parameter | description | Default value |
 |---|---|---|---|---|
 | filePath | FilePath | The path to the file in which log messages will be sent. Tilde in the path will expand to the home directory of the current user. | **Mandatory**, no default value. |
 
@@ -51,13 +53,16 @@ This appender will send the log messages over the network, to an NSLogger viewer
 
 **Class** (to use in configuration dictionary) : NSLoggerAppender
 
-| Propery name | Configuration parameter name | description | Default value |
+| Propery name | Configuration dictionary parameter | description | Default value |
 |---|---|---|---|
 | bonjourServiceName (init time only) | BonjourServiceName | The name of the bonjour service to which log messages should be sent. | **Mandatory** when using a bonjour configuration, no default value. |
 | remoteHost (init time only) | RemoteHost | The IP address to which log messages will be sent. | 127.0.0.1 |
 | remotePort (init time only) | RemotePort | The TCP port to which log messages will be sent. | 50000 |
 | useLocalCache (init time only) | UseLocalCache | If set to YES, the log messages will be stored in memory if the viewer cannot be reached, to be sent once connected. | true |
 | useSSL (init time only) | UseSSL | If set to YES, the connection to the viewer will be secured using SSL. | true |
+
+### Example uses
+The NSLogger appender is a good candidate to get logs in a development environment, especially if you are developing for a device that is not connected to the computer while running (for exemple a software running on an iPhone or iPad with a device connected on the lighting port).
 
 ## The ASL appender
 
@@ -69,3 +74,15 @@ This appender is a good choice for release versions of most softwares.
 **Class** (to use in configuration dictionary) : ASLAppender
 
 The ASL appender has no additional properties.
+
+### Example uses
+
+The ASL appender is a good candidate for released software.
+
+## The NSLog appender
+
+This appender will simply print logs using NSLog.
+
+### Example uses
+
+This appender is mostly interesting if you want to have the exact same behaviour as NSLog.
