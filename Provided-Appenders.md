@@ -1,11 +1,11 @@
 # Appenders
 Appenders are the last object on the processing chain of the log messages. They are responsible for writing the messages to their destination (a file, the terminal, the network, ...).
 
-Here is a list of the different appenders provided by Log4swift, with their properties, and the identifier that should be used when configuring the log system with a dictionary or a file.
+Here is a list of the different appenders provided by Log4swift, with their properties (in the Property name column), and the identifier that should be used when configuring the log system with a dictionary or a file (in the Configuration dictionary parameter column).
 
 All appenders have the following properties in common :
 
-| Propery name | Configuration parameter name | description | Default value |
+| Propery name | Configuration dictionary parameter | description | Default value |
 |---|---|---|---|---|
 | thresholdLevel | ThresholdLevel | The [[log level|Log Levels]] bellow which messages will be ignored. | Debug |
 | formatter | FormatterId | The formatter that will apply a format to the log message before sending it to its destination | No formatter |
