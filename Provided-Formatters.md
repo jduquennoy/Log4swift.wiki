@@ -22,6 +22,14 @@ The descriptive format is composed of text, markers, and marker options.
 | m | - | The log message itself |
 | % | - | The '%' character |
 
+### Configuration parameters
+
+**Class** (to use in configuration dictionary) : PatternFormatter
+
+| Propery name | Configuration dictionary parameter | description | Default value |
+|---|---|---|---|---|
+| no property, provided at init time | Pattern | The pattern to use to format a message | No default value, this parameter is mandatory. |
+
 ### Exemple patterns
 
 | Pattern | Result |
