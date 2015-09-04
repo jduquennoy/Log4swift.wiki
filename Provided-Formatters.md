@@ -19,6 +19,8 @@ The descriptive format is composed of text, markers, and marker options.
 | l | - | The [[level|Log Levels]] of the message. |
 | n | - | The name (the identifier) of the logger to which the message has been sent |
 | d | A date format using [[the strftime format|http://man7.org/linux/man-pages/man3/strftime.3.html]]. | The date at which the message was sent |
+| L | - | the number of the line where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
+| F | - | the name of the file where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
 | m | - | The log message itself |
 | % | - | The '%' character |
 
@@ -35,3 +37,4 @@ The descriptive format is composed of text, markers, and marker options.
 | Pattern | Result |
 |---|---|
 | %d{%F %H:%M:%S} - %l # %m | 2015-07-31 23:55:15 - Debug # The log message |
+| %F:%L:1: %l: %m | /path/to/sourceFile.swift:85:1: error: The error message |
