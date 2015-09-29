@@ -14,6 +14,23 @@ All appenders have the following properties in common :
 
 This appender will write messages to stdout or stderr.
 
+### Logs Coloring
+
+This appender can colorize both the text and its background when writing logs to an XTerm-color, or the the Xcode console, if the XcodeColors plugin is installed (see https://github.com/robbiehanson/XcodeColors).
+A text color and a background color can be defined for each log level.
+
+Here is a list of available colors :
+- Black
+- White
+- DarkGrey, Grey, LightGrey
+- LightRed, Red, DarkRed
+- LightGreen, Green, DarkGreen
+- LightBlue, Blue, DarkBlue
+- LightYellow, Yellow, DarkYellow
+- Purple, lightPurple, DarkPurple
+
+The name of those colors can be used when configuring Log4swift with a dictionary or a plist file.
+
 ### Configuration parameters
 
 **Class** (to use in configuration dictionary) : StdoutAppender
@@ -21,6 +38,8 @@ This appender will write messages to stdout or stderr.
 | Propery name | Configuration dictionary parameter | description | Default value |
 |---|---|---|---|---|
 | errorThresholdLevel | ErrorThresholdLevel | The [[log level|Log Levels]] bellow which messages will be sent to stdOut. Messages at this level or above will be sent to stderr. | Error |
+| textColors | TextColors | A dictionary defining for each log level the color of the text. | No colors |
+| backgroundColors | BackgroundColors | A dictionary defining for each log level the backgroudn color of the text. | No colors |
 
 ### Example uses
 The StdoutAppender is a good candidate for CLI tools, or to issue logs to Xcode's console while developing.
