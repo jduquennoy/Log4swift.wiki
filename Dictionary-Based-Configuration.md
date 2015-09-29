@@ -63,9 +63,12 @@ Formatters:
 	  Pattern: %d - %m
 Appenders:
 	- Identifier: consoleAppender
-	  Class: ConsoleAppender
+	  Class: StdOutAppender
 	  ThresholdLevel: Debug
 	  ErrorThresholdLevel: Error
+	  TextColors:
+	  	  Error: Red
+	  	  Warning: Orange
 	- Identifier: errorFileAppender
 	  Class: FileAppender
 	  ThresholdLevel: Error
