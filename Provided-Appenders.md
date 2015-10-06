@@ -81,7 +81,7 @@ This appender will send the log messages over the network, to an NSLogger viewer
 | useSSL (init time only) | UseSSL | If set to YES, the connection to the viewer will be secured using SSL. | true |
 
 ### Example uses
-The NSLogger appender is a good candidate to get logs in a development environment, especially if you are developing for a device that is not connected to the computer while running (for exemple a software running on an iPhone or iPad with a device connected on the lighting port).
+The NSLogger appender is a good candidate to get logs in a development environment, especially if you are developing for a device that is not connected to the computer while running (for example a software running on an iPhone or iPad with a device connected on the lighting port).
 
 ## The ASL appender
 
@@ -97,7 +97,7 @@ The ASL appender has no additional properties.
 ### Additional notes
 * ASL will filter out info and debug messages by default. This configuration can be changed either using aslmanager or editing /etc/asl.conf.
 
-### Exemple uses
+### Example uses
 
 The ASL appender is a good candidate for released software.
 
