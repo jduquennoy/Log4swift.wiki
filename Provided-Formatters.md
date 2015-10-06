@@ -9,7 +9,7 @@ This formatter will add textual elements around the message, following a pattern
 
 The descriptive format is composed of text, markers, and marker options.
 
-* **A marker** is a single character that forwards a '%'. This marker is case sensitive. For exemple : %d, %m, %n ...
+* **A marker** is a single character that forwards a '%'. This marker is case sensitive. For example : %d, %m, %n ...
 * **A marker option** appears just after a marker, in the form of text between brackets : {options}
 * Everything that is neither a marker nor a marker option is considered as text, that will be copied in the formatted message
 
@@ -32,7 +32,7 @@ The descriptive format is composed of text, markers, and marker options.
 |---|---|---|---|---|
 | no property, provided at init time | Pattern | The pattern to use to format a message | No default value, this parameter is mandatory. |
 
-### Exemple patterns
+### Example patterns
 
 | Pattern | Result |
 |---|---|
