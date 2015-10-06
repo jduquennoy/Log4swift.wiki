@@ -34,7 +34,7 @@ Elements that you can find in the arrays and the root logger are all dictionarie
 
 ### Loggers
 Loggers are quite different from other items for one reason, there is a hierarchy between them : when you define a logger, most properties are not mandatory. If no value is provided, the one from the closest parent will be  used (see [[the logger factory details|Logger Factory]] for a more in depth explanation of how the parent is found). Ultimately, the root logger will be used as parent. If it is not configured, its default values applies.  
-In this exemple bellow, logger1 will inherit the root logger's appenders, while logger2.son will inherit logger2's appenders, and the root logger's threshold level. 
+In this example bellow, logger1 will inherit the root logger's appenders, while logger2.son will inherit logger2's appenders, and the root logger's threshold level. 
 
 ![](https://github.com/jduquennoy/Log4swift/wiki/images/LoggersConfiguration-propertiesInheritence.png)
 
@@ -52,7 +52,7 @@ The reader will sort logger definitions by identifier length : the shorter ident
 
 So by default, the root logger logs all messages bellow the Error level to stdout, and all messages at Error or Fatal level to stdErr.
 
-## Complete dictionary exemple
+## Complete dictionary example
 Here is a dictionary that will create a root logger that will log fatal, error and warning messages to the console, error and fatal messages to a specific file. A specific logger is added to enable debug logs in the console for a given feature of the software.  
 It is provided here in Yaml format, for its readability.
 
@@ -83,9 +83,9 @@ Loggers:
 	- ThresholdLevel: Debug
 ````
  
-As of today, Log4Swift can natively read plist files. Exemple plist are available in the source code, in the Log4swiftTests/Resources repository.
+As of today, Log4Swift can natively read plist files. Example plist are available in the source code, in the Log4swiftTests/Resources repository.
 
-## Exemple code
+## Example code
 This proposed code will load the configuration from an embedded plist file called logConfiguration.plist, and will then try to load another external configuration file in the user home directory.
 
 Keep in mind that accessing a file in the user directory will require some special entitlements if your application is sandboxed.
