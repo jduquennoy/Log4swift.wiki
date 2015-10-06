@@ -77,7 +77,7 @@ let consoleFormatter = PatternFormatter("consoleFormatter");
 appender.formatter = consoleFormatter;
 ````
 
-## Complete Example
+## Complete example
 In this example, we setup the logging system to issue all logs but debug ones to the console, and error logs to a specific file. A formatter is used to add the current date to the log entry, and a custom logger called "application.feature" is defined to also print its debug messages to the console.
 
 ````
