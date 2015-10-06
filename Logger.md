@@ -1,7 +1,7 @@
 # The logger
 A logger is an object you will use to log messages.
 It is associated with three parameters :
-* a UTI-style identifier (for exemple _project.feature1.loggerName_)
+* a UTI-style identifier (for example _project.feature1.loggerName_)
 * a [[Threshold level|Log Levels]], below which messages will be ignored
 * a list of [[appenders|Appenders]], to which messages will be sent
 
@@ -13,6 +13,6 @@ If you request a logger to the factory with a UTI that does not exist, the facto
 
 The generated logger will use the same parameter as its parent, the only difference being its UTI.
 
-If you change a setting of the parent logger, this change will also apply to the generated logger. For exemple, if you change the threshold level of the parent, or if you add a new appender to the parent, the generated logger will also use the new values.
+If you change a setting of the parent logger, this change will also apply to the generated logger. For example, if you change the threshold level of the parent, or if you add a new appender to the parent, the generated logger will also use the new values.
 
 if you change a setting of the generated logger, the relationship with the parent is broken. Changes to the settings of the former parent logger will no longer affect generated logger.
