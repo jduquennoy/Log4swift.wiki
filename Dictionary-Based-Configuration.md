@@ -43,6 +43,7 @@ Here are the parameters for a logger definition :
 * **Identifier** : The UTI-style identifier of the logger. This entry is mandatory for all loggers but the root one.
 * **ThresholdLevel** : The [[log level|Log Levels]] name bellow which logs will be ignored. This entry is optional, the parent value will be inherited if not specified.
 * **AppenderIds** : An array of appender identifiers that will be used to issue the logs. This entry is optional, the parent value will be inherited if not specified. An appender with the specified identifier must exist in the array of appenders for all entries.
+* **Asynchronous** : A boolean indicating indicating if the logger should be asynchronous. By default, the logger will be synchronous.
 
 The reader will sort logger definitions by identifier length : the shorter identifiers will get read first, so that you don't have to worry about the order in which you declare loggers, the hierarchy will always be respected.
 
