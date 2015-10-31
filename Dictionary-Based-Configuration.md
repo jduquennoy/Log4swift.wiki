@@ -83,6 +83,7 @@ RootLogger:
 Loggers:
 	- Identifier: MySoftware.GreatFeature
 	- ThresholdLevel: Debug
+	- Asynchronous: true
 ````
  
 As of today, Log4Swift can natively read plist files. Example plist are available in the source code, in the Log4swiftTests/Resources repository.
