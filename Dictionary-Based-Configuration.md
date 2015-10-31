@@ -50,6 +50,7 @@ The reader will sort logger definitions by identifier length : the shorter ident
 #### The root logger default values
 * **ThresholdLevel** : Debug
 * **Appenders** : A single ConsoleAppender, with a Debug threshold level, and an Error ErrorThresholdLevel
+* **Asynchronous** : A boolean indicating indicating if the logger should be asynchronous. By default, the logger will be synchronous.
 
 So by default, the root logger logs all messages bellow the Error level to stdout, and all messages at Error or Fatal level to stdErr.
 
