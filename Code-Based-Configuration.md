@@ -47,6 +47,7 @@ The created logger will use a default empty configuration.
 * **identifier**: requested by the init, it cannot be changed afterwards. See 
 * **appenders**: defines where the logs will be sent
 * **thresholdLevel**: defines the [[log level|Log Levels]] below which logs will be ignored.
+* **asynchronous**: defines wether the messages sent to the logger should be handled synchronously or asynchronously. By default, loggers are synchronous.
 
 ## Configuration of appenders
 The only way to create appenders is the manual way : call its constructor. Once created, the appender can be added to a logger to be used.
