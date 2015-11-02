@@ -1,6 +1,5 @@
 # Configuring the logging system by code
 
-## Pros and cons
 ### Pros
 * Allows you to change the configuration on the fly while running
 * Can be bound to a UI
