@@ -1,13 +1,12 @@
 # Configuring the logging system using dictionary
 
-## Pros and cons
-### Pros
+#### Pros
 * Dictionary can be easily stored in a file
 * Multiple dictionaries can be loaded, and will complement the previously loaded ones. The application can embed a base setup, and propose the user to create a simple configuration file to customize it.
 * A dictionary in a file can be more readable than code
 * Fully functional in objective-c
 
-### Cons
+#### Cons
 * Less dynamic than code-base configuration
 
 ## Anatomy of a configuration dictionary
