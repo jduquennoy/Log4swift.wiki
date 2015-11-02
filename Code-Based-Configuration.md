@@ -1,10 +1,10 @@
 # Configuring the logging system by code
 
-### Pros
+#### Pros
 * Allows you to change the configuration on the fly while running
 * Can be bound to a UI
 
-### Cons
+#### Cons
 * Quite verbose when building complexe configurations, not super easy to get an overview of the configuration
 * Requires to build a UI to modify the configuration at run time
 * Not fully accessible in Objective-C
