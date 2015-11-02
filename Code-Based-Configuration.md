@@ -1,4 +1,4 @@
-# Configuring the logging system using the API
+# Configuring the logging system by code
 
 ## Pros and cons
 ### Pros
@@ -6,9 +6,24 @@
 * Can be bound to a UI
 
 ### Cons
-* Quite verbose, not super easy to get an overview of the configuration
+* Quite verbose when building complexe configurations, not super easy to get an overview of the configuration
 * Requires to build a UI to modify the configuration at run time
 * Not fully accessible in Objective-C
+
+## One line configuration
+One line configuration is available for some classical situations. All those configurations are set by calling one of the *configureFor...* methods of the LoggerFactory class. This is meant to simplify as much as possible the use for simple, typical situations.
+
+* *configureForXcodeConsole(thresholdLevel: LogLevel = .Debug)*  
+will send logs to stderr, which means it will appear in Xcode's console when running your project from the IDE. Log will be colored if you have XcodeColors installed (dark red for fatal, red for error, orange for warning, blue for info, and grey for debug).  
+This configuration is **not** meant to be used in a production environment.
+
+* *configureForNSLogger(remoteHost: String = "127.0.0.1", remotePort: UInt32 = 50000, thresholdLevel: LogLevel = .Debug)*  
+will send logs to an NSLogger client. It will use and SSL connection, and local cache will be enabled.  
+This configuration is **not** meant to be used in a production environment.
+
+* *configureForSystemConsole(thresholdLevel: LogLevel = .Warning)*  
+will send logs to the system logging service, which means it will be available in the Console.app application, and in the system.log file.  
+This configuration can fit a production use.
 
 ## Configuration of loggers
 ### Configuring the root logger
