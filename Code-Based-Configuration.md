@@ -9,7 +9,7 @@
 * Requires to build a UI to modify the configuration at run time
 * Not fully accessible in Objective-C
 
-## One line configuration
+## One line configuration (swift only)
 One line configuration is available for some classical situations. All those configurations are set by calling one of the *configureFor...* methods of the LoggerFactory class. This is meant to simplify as much as possible the use for simple, typical situations.
 
 * *configureForXcodeConsole(thresholdLevel: LogLevel = .Debug)*  
