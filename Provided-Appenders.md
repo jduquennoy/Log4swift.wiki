@@ -22,12 +22,13 @@ A text color and a background color can be defined for each log level.
 Here is a list of available colors :
 - Black
 - White
-- DarkGrey, Grey, LightGrey
+- LightGrey, Grey, DarkGrey
 - LightRed, Red, DarkRed
 - LightGreen, Green, DarkGreen
 - LightBlue, Blue, DarkBlue
 - LightYellow, Yellow, DarkYellow
-- Purple, lightPurple, DarkPurple
+- LightPurple, Purple, DarkPurple
+- LightOrange, Orange, DarkOrange
 
 The name of those colors can be used when configuring Log4swift with a dictionary or a plist file.
 
