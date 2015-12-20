@@ -6,8 +6,7 @@ Log4swift defines 6 effective log levels, plus one for configuration purpose onl
 * Info
 * Debug
 * Trace
-
-* Off
+* Off (configuration purpose only)
 
 Fatal is the highest log level, Trace is the lowest log level.
 The Off level cannot be used to log messages, but can be use as a threshold level for loggers and appenders, to mute them.
