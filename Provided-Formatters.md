@@ -14,15 +14,24 @@ The descriptive format is composed of text, markers, and marker options.
 * Everything that is neither a marker nor a marker option is considered as text, that will be copied in the formatted message
 
 ### Available markers
-| Letter | Options | Description |
+| Letter | Specific options | Description |
 |---|---|---|
 | l | - | The [[level|Log Levels]] of the message. |
 | n | - | The name (the identifier) of the logger to which the message has been sent |
 | d | A date format using [[the strftime format|http://man7.org/linux/man-pages/man3/strftime.3.html]]. | The date at which the message was sent |
-| L | - | the number of the line where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
-| F | - | the name of the file where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
+| L | - | The number of the line where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
+| F | - | The path of the file from where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
+| f | - | The name of the file from where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
+| M | - | The name of the method from where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
 | m | - | The log message itself |
 | % | - | The '%' character |
+
+### Options available to all markers
+Those options can be used in the configuration section of any of the markers.
+
+| Name | Value | Description |
+|---|---|---|
+| padding | A integer (positive or negative) | Specify a fixed length for the the content of the marker. If the content is longer than the pad, it is truncated. If the content is shorter, spaces are added. If the value is negative, the padding will happen on the left. If the value is positive, the padding will happen on the right. |
 
 ### Configuration parameters
 
