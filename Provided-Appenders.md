@@ -41,9 +41,12 @@ The name of those colors can be used when configuring Log4swift with a dictionar
 | errorThresholdLevel | ErrorThresholdLevel | The [[log level|Log Levels]] bellow which messages will be sent to stdOut. Messages at this level or above will be sent to stderr. | Error |
 | textColors | TextColors | A dictionary defining for each log level the color of the text. | No colors |
 | backgroundColors | BackgroundColors | A dictionary defining for each log level the backgroudn color of the text. | No colors |
+| ttyType | ForcedTTYType | The type of TTY determines how coloring should be handled. It is auto-detected, but can be overridden manually if needed. The two possible values are **xterm** for xterm-256color-compatible terminals and **xcodecolors** for Xcode with the XcodeColors plugin installed. | Automatically detected |
 
 ### Example uses
 The StdoutAppender is a good candidate for CLI tools, or to issue logs to Xcode's console while developing.
+
+If you want to have syntax coloring in Xcode when debugging modules that will be loaded by another application (such as system extensions), you will have to force the TTY type, as the environment set by Xcode will most probably not be forwarded to your module.
 
 ### Additionnal notes
 
