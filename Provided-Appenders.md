@@ -46,12 +46,11 @@ The name of those colors can be used when configuring Log4swift with a dictionar
 ### Example uses
 The StdoutAppender is a good candidate for CLI tools, or to issue logs to Xcode's console while developing.
 
-If you want to have syntax coloring in Xcode when debugging modules that will be loaded by another application (such as system extensions), you will have to force the TTY type, as the environment set by Xcode will most probably not be forwarded to your module.
-
 ### Additionnal notes
 
 * Xcode will only display messages issued to stderr in its console. So when running your program in Xcode, you should set the errorThresholdLevel parameter to Debug, so that all messages are sent to stderr.
 * When using this appender for a CLI program, it is a good practice to set ErrorThresholdLevel to Error : that will allow users to split information messages an error messages, and some CLI client rely on the content of stdErr after execution to know if an error occured.
+* If you want to have syntax coloring in Xcode when debugging modules that will be loaded by another application (such as system extensions), you will have to force the TTY type, as the environment set by Xcode will most probably not be forwarded to your module.
 
 ## The file appender
 
