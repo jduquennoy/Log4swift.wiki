@@ -1,7 +1,12 @@
 # How to use Log4swift
 
 ## Including it in your project
-TODO
+
+### Manually
+
+1. Copy the compiled Log4swift.framework in your project
+2. Add the library to the "Embedded Binaries" build phase
+3. Ensure the "EMBEDDED_CONTENT_CONTAINS_SWIFT" build setting (called "Embedded Content Contains Swift Code" in the UI is set to YES
 
 ## Configuring the log system
 Configuring the logging system means defining
