@@ -19,6 +19,7 @@ The descriptive format is composed of text, markers, and marker options.
 | l | - | The [[level|Log Levels]] of the message. |
 | n | - | The name (the identifier) of the logger to which the message has been sent |
 | d | A date format using [[the strftime format|http://man7.org/linux/man-pages/man3/strftime.3.html]]. | The date at which the message was sent |
+| D | A date format using NSDateFormatter's format, based on [[the Unicode Technical Standard #35|http://www.unicode.org/reports/tr35/tr35-31/tr35-dates.html#Date_Format_Patterns]]. | The date at which the message was sent |
 | L | - | The number of the line where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
 | F | - | The path of the file from where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
 | f | - | The name of the file from where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
