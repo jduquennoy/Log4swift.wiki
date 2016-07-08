@@ -68,7 +68,7 @@ The only way to create appenders is the manual way : call its constructor. Once 
 
 ````
 let logger = LoggerFactory.sharedInstance.getLogger("alreadyConfiguredLogger");
-let newAppender = ConsoleAppender("consoleAppender");
+let newAppender = StdOutAppender("stdOutAppender");
 // insert here your appender configuration
 logger.appenders = [newAppender];
 ````
@@ -86,7 +86,7 @@ The only way to create formatters is the manual way : call its constructor. Once
 All formatters have an identifier (as for the appenders, that identifier is not used in the case of code-based configuration), and each kind of formatter has its own settings. See [[the list of provided formatters|Provided Formatters]] for a complete list.
 
 ````
-let appender = ConsoleAppender("consoleAppender");
+let appender = StdOutAppender("stdOutAppender");
 let consoleFormatter = PatternFormatter("consoleFormatter");
 // insert here your formatter configuration
 appender.formatter = consoleFormatter;
@@ -100,14 +100,14 @@ let sharedFactory = LoggerFactory.sharedInstance;
 
 let defaultFormatter = try! PatternFormatter(identifier: "default formatter", pattern: "%d - %m");
 
-let consoleAppender = ConsoleAppender("consoleAppender");
-consoleAppender.formatter = defaultFormatter;
+let stdOutAppender = StdOutAppender("stdOutAppender");
+stdOutAppender.formatter = defaultFormatter;
 
 let fileAppender = FileAppender(identifier: "fileAppender", filePath: "/var/log/errors.log");
 fileAppender.formatter = defaultFormatter;
 fileAppender.thresholdLevel = .Error;
 
-sharedFactory.rootLogger.appenders = [consoleAppender, fileAppender];
+sharedFactory.rootLogger.appenders = [stdOutAppender, fileAppender];
 sharedFactory.rootLogger.thresholdLevel = .Info;
 
 let debugLogger = sharedFactory.getLogger("application.feature");
