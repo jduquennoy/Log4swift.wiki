@@ -24,6 +24,9 @@ The descriptive format is composed of text, markers, and marker options.
 | F | - | The path of the file from where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
 | f | - | The name of the file from where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
 | M | - | The name of the method from where the log was issued. Require use of specific log methods with file and line parameters when calling from Objective-C code. |
+| t | - | The id of the current thread in hexadecimal notation. |
+| T | - | The name of the current thread of GCD queue. |
+| p | - | The id of the current process of GCD queue. |
 | m | - | The log message itself |
 | % | - | The '%' character |
 
